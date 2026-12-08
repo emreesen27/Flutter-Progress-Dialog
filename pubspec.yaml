@@ -1,6 +1,6 @@
 name: sn_progress_dialog
 description: Customizable progress dialog package for Flutter.(Captures the progress value)
-version: 2.0.0
+version: 3.0.0
 homepage: https://github.com/emreesen27/Flutter-Progress-Dialog
 
 environment:
